@@ -1,8 +1,10 @@
+import ListaSentencji from './ListaSentencji.jsx';
+import { sentencje } from './sentencje.js';
 function App() {
  return (
  <main>
  <h1>Sentencje</h1>
- <p>Pierwsza strona w React.</p>
+ <ListaSentencji lista={sentencje} />
  </main>
  );
 }
